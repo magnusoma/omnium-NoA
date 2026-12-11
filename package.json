@@ -1,0 +1,11 @@
+{
+  "name": "omnium-skill",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.65.2"
+  },
+  "scripts": {
+    "postinstall": "playwright install chromium"
+  }
+}

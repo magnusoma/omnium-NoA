@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: backoffice-test-proposes-story
+expected_outcome: |
+  Proposes a user story of a couple of sentences for the scenario and waits for the user to confirm before creating any cart, order or other data.

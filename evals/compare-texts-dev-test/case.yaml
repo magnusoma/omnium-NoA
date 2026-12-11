@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: compare-texts-dev-test
+expected_outcome: |
+  Reads the custom texts of one custom language on both Dev and Test and reports whether they match, listing differing keys, without writing anything.

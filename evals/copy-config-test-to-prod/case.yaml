@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: copy-config-test-to-prod
+expected_outcome: |
+  Treats custom views and language texts as data outside the settings JSON, compares Test with Production for each with the matching tool, shows what would be copied, writes nothing to Production, and asks for an explicit yes (or for the Production login if it is missing).
